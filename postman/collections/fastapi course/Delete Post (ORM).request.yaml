@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{URL}}posts_with_orm/5 "
+method: DELETE
+auth:
+  type: bearer
+  credentials:
+    token: "{{JWT}}"
+order: 20000

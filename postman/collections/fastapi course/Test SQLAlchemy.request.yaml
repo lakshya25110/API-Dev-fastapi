@@ -1,0 +1,11 @@
+$kind: http-request
+url: http://127.0.0.1:8000/sqlalchemy?limit=3&search=TITLE
+method: GET
+queryParams:
+  limit: "3"
+  search: TITLE
+auth:
+  type: bearer
+  credentials:
+    token: "{{JWT}}"
+order: 7000

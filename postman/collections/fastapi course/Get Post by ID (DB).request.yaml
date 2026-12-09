@@ -1,0 +1,8 @@
+$kind: http-request
+name: 'Get Post by ID (DB)'
+url: 'http://127.0.0.1:8000/posts_with_db/{id}'
+method: GET
+pathVariables:
+  - key: id
+    value: '1'
+order: 5000

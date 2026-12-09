@@ -1,0 +1,4 @@
+#below things will not be included to git as not necessary 
+__pycache__
+venv/
+.env

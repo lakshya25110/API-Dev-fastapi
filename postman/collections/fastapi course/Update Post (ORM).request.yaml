@@ -1,0 +1,18 @@
+$kind: http-request
+url: http://127.0.0.1:8000/posts_with_orm/7
+method: PUT
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+        "title": "new title mame by jaya id9hehe",
+        "content": "content by jaya",
+        "published": true
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{JWT}}"
+order: 17000

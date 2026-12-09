@@ -1,0 +1,18 @@
+$kind: http-request
+url: http://127.0.0.1:8000/posts_with_orm
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+        "title": "Third post",
+        "content": "Third content",
+        "published": true
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{JWT}}"
+order: 12000

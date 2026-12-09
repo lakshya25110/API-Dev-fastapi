@@ -1,0 +1,23 @@
+$kind: http-request
+url: "{{URL}}auth"
+method: POST
+body:
+  type: formdata
+  content:
+    - type: text
+      key: username
+      value: vasanthi45@gmail.com
+      description: ""
+      disabled: false
+    - type: text
+      key: password
+      value: vasanthi
+      description: ""
+      disabled: false
+scripts:
+  - type: afterResponse
+    code: "let response = pm.response.json();\r
+
+      pm.environment.set(\"JWT\", response.access_token);"
+    language: text/javascript
+order: 14000
